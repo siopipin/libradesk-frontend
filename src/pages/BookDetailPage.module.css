@@ -1,0 +1,17 @@
+.meta {
+  margin: 0 0 0.75rem;
+  color: #333;
+}
+
+.label {
+  display: inline-block;
+  min-width: 4.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.synopsis {
+  margin: 0 0 1rem;
+  line-height: 1.45;
+  color: #222;
+}

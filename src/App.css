@@ -1,0 +1,14 @@
+/* Utilitas bersama halaman (cari di katalog) */
+.App-search {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.App-search input {
+  padding: 0.45rem 0.55rem;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  font: inherit;
+}
