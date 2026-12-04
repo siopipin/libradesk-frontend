@@ -1,0 +1,27 @@
+.list {
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.author {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.empty {
+  margin: 0.75rem 0 0;
+  color: #666;
+  font-size: 0.95rem;
+}
