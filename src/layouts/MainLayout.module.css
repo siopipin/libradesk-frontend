@@ -1,0 +1,49 @@
+.shell {
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  color: #111;
+  background: #f7f7f7;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding: 0.9rem 1.25rem;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.brand {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+
+.link {
+  color: #333;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.link:hover {
+  color: #0f766e;
+}
+
+.active {
+  color: #0f766e;
+  font-weight: 600;
+}
+
+.main {
+  padding: 1rem 1.25rem 2rem;
+  max-width: 40rem;
+}
